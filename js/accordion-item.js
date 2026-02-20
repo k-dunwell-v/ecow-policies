@@ -1,0 +1,2 @@
+if(!customElements.get("accordion-item")){class AccordionItem extends customElements.get("dropdown-disclosure"){constructor(){super()}connectedCallback(){setTimeout(()=>{this.hasAttribute("data-expanded")||(this.querySelector("details").open=!1),this.init()})}}customElements.define("accordion-item",AccordionItem)}
+//# sourceMappingURL=/cdn/shop/t/100/assets/accordion-item.js.map?v=71350678507979183681761643640
